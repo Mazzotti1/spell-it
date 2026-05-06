@@ -27,7 +27,7 @@ Jogo do gênero Rogue Like desenvolvido completamente em python com uma mecânic
 
 1. **Clone o repositório:**
 
-   [git clone https://github.com/seuusuario/seu-repositorio.git](https://github.com/Mazzotti1/spell-it.git)
+   [git clone https://github.com/Mazzotti1/spell-it.git](https://github.com/Mazzotti1/spell-it.git)
 
 2. **Entre na pasta "app"**   
     CD app
